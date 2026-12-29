@@ -1,19 +1,121 @@
 {
-  "updated_at": "2026-12-29T17:10:33.977971+00:00",
+  "updated_at": "2026-12-29T18:23:40.473686+00:00",
   "auto_publish": true,
   "approval_required": false,
   "guidelines": [
     {
-      "title": "WBC Growth Factors: ASCO Guideline Update",
+      "title": "NCCN Clinical Practice Guidelines in Oncology",
+      "source": "NCCN",
+      "year": "2026",
+      "url": "https://www.nccn.org/guidelines"
+    },
+    {
+      "title": "ASCO Clinical Practice Guidelines",
       "source": "ASCO",
       "year": "2026",
       "url": "https://www.asco.org/guidelines"
     },
     {
-      "title": "ESMO Clinical Practice Guideline Express Update on daraxonrasib",
+      "title": "ESMO Clinical Practice Guidelines",
       "source": "ESMO",
       "year": "2026",
       "url": "https://www.esmo.org/guidelines"
+    },
+    {
+      "title": "NCI PDQ Cancer Information Summaries",
+      "source": "NCI PDQ",
+      "year": "2026",
+      "url": "https://www.cancer.gov/publications/pdq"
+    },
+    {
+      "title": "NICE Cancer Guidelines",
+      "source": "NICE",
+      "year": "2026",
+      "url": "https://www.nice.org.uk/guidance/published?topic=cancer"
+    },
+    {
+      "title": "ASTRO Clinical Practice Guidelines",
+      "source": "ASTRO",
+      "year": "2026",
+      "url": "https://www.astro.org/patient-care-and-research/clinical-practice-statements"
+    },
+    {
+      "title": "ASH Clinical Practice Guidelines",
+      "source": "ASH",
+      "year": "2026",
+      "url": "https://www.hematology.org/education/clinicians/guidelines"
+    },
+    {
+      "title": "MASCC Supportive Care Guidelines",
+      "source": "MASCC",
+      "year": "2026",
+      "url": "https://mascc.org/resources/mascc-guidelines/"
+    },
+    {
+      "title": "WHO Cancer Guidelines",
+      "source": "WHO",
+      "year": "2026",
+      "url": "https://www.who.int/health-topics/cancer"
+    },
+    {
+      "title": "Saudi National Cancer Center Guidelines",
+      "source": "Saudi NCC",
+      "year": "2026",
+      "url": "https://shc.gov.sa/en/NCC/Pages/default.aspx"
+    },
+    {
+      "title": "ESTRO Guidelines",
+      "source": "ESTRO",
+      "year": "2026",
+      "url": "https://www.estro.org/Science/Guidelines"
+    },
+    {
+      "title": "SIOP Pediatric Oncology Guidelines",
+      "source": "SIOP",
+      "year": "2026",
+      "url": "https://siop-online.org"
+    },
+    {
+      "title": "Children's Oncology Group Guidelines",
+      "source": "COG",
+      "year": "2026",
+      "url": "https://childrensoncologygroup.org"
+    },
+    {
+      "title": "ESGO Gynecological Oncology Guidelines",
+      "source": "ESGO",
+      "year": "2026",
+      "url": "https://www.esgo.org/explore/guidelines/"
+    },
+    {
+      "title": "IASLC Lung Cancer Guidelines",
+      "source": "IASLC",
+      "year": "2026",
+      "url": "https://www.iaslc.org"
+    },
+    {
+      "title": "SSO Surgical Oncology Guidelines",
+      "source": "SSO",
+      "year": "2026",
+      "url": "https://www.surgonc.org"
+    },
+    {
+      "title": "CAP Cancer Protocols",
+      "source": "CAP",
+      "year": "2026",
+      "url": "https://www.cap.org/protocols-and-guidelines/cancer-reporting-tools/cancer-protocol-templates"
+    },
+    {
+      "title": "IARC WHO Tumour Classification",
+      "source": "IARC",
+      "year": "2026",
+      "url": "https://whobluebooks.iarc.who.int"
+    },
+    {
+      "title": "AJCC TNM Staging",
+      "source": "AJCC",
+      "year": "2026",
+      "url": "https://cancerstaging.org"
     }
   ]
 }
