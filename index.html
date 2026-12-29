@@ -950,7 +950,7 @@ document.getElementById(&#x27;year&#x27;).textContent = new Date().getFullYear()
         <div class="sub">Demo — approval pending. Preparation logistics only; always follow your consultant’s instructions. These guides do not interpret results.</div>
         <div class="guide-grid">
           <div class="guide-card"><h3>Histopathology</h3><span class="scan-tag scan-scanning">Demo — approval pending</span><p>Bring your previous Histopathology reports if you have them. Wear clothing that allows chest access for electrodes. Follow your consultant’s instructions about medicines.</p></div>
-          <div class="guide-card"><h3>PET-CT (PET-CTcardiogram)</h3><span class="scan-tag scan-scanning">Demo — approval pending</span><p>Bring previous echo reports for comparison. The scan is done lying on your side; allow extra time for the appointment. Follow your consultant’s instructions.</p></div>
+          <div class="guide-card"><h3>PET-CT (Echocardiogram)</h3><span class="scan-tag scan-scanning">Demo — approval pending</span><p>Bring previous echo reports for comparison. The scan is done lying on your side; allow extra time for the appointment. Follow your consultant’s instructions.</p></div>
           <div class="guide-card"><h3>Tumor Markers Monitor</h3><span class="scan-tag scan-scanning">Demo — approval pending</span><p>A small recorder is fitted and worn for the period your consultant sets, usually 24 hours. Note symptoms and times as instructed, and return the device on time.</p></div>
           <div class="guide-card"><h3>Stress Test</h3><span class="scan-tag scan-scanning">Demo — approval pending</span><p>Wear comfortable clothes and walking shoes. Ask the clinic beforehand about food, caffeine and medicines — follow your consultant’s instructions only.</p></div>
           <div class="guide-card"><h3>Staging (TNM)</h3><span class="scan-tag scan-scanning">Demo — approval pending</span><p>The clinic will give you written preparation and consent information before the procedure, including fasting and medicine instructions. Follow those instructions exactly and bring all previous reports.</p></div>
@@ -992,28 +992,28 @@ var STATUS = {
   exceptions:{label:"Exception",pill:"exc",chip:"Exceptions"}
 };
 var patients = [
- {name:"Ayesha Khan",mr:"MR-10482",phone:"+966 5X XXX 4567",condition:"Hypertension, suspected angina",history:"No previous MI / PCI / CABG / stent",htn:"Yes — controlled",dm:"No",meds:"Amlodipine 5mg OD (synthetic)",allergies:"None known",lastEcg:"12 Dec 2026",lastPET-CT:"28 Nov 2026",
+ {name:"Ayesha Khan",mr:"MR-10482",phone:"+966 5X XXX 4567",condition:"Hypertension, suspected angina",history:"No previous MI / PCI / CABG / stent",htn:"Yes — controlled",dm:"No",meds:"Amlodipine 5mg OD (synthetic)",allergies:"None known",lastEcg:"12 Dec 2026",lastEcho:"28 Nov 2026",
   hist:[["RPT-2601","Histopathology","Today, 09:42 AM","Awaiting Review"],["RPT-2418","PET-CT","12 Dec 2026","Reviewed"],["RPT-2305","Labs","28 Nov 2026","Reviewed"]],
   notes:[["Previous Histopathology compared; continue current plan pending new Histopathology review.","Dr. SYED MOHSIN ALI · 12 Dec 2026"],["Patient advised to upload latest Histopathology before follow-up.","Clinic staff · 10 Dec 2026"]]},
- {name:"Ahmed Raza",mr:"MR-10517",phone:"+966 5X XXX 2210",condition:"Ischaemic heart disease",history:"PCI with stent (2024, synthetic)",htn:"Yes",dm:"Yes — type 2",meds:"Aspirin, Atorvastatin, Metformin (synthetic)",allergies:"Penicillin (synthetic)",lastEcg:"05 Dec 2026",lastPET-CT:"Yesterday (uploaded)",
+ {name:"Ahmed Raza",mr:"MR-10517",phone:"+966 5X XXX 2210",condition:"Ischaemic heart disease",history:"PCI with stent (2024, synthetic)",htn:"Yes",dm:"Yes — type 2",meds:"Aspirin, Atorvastatin, Metformin (synthetic)",allergies:"Penicillin (synthetic)",lastEcg:"05 Dec 2026",lastEcho:"Yesterday (uploaded)",
   hist:[["RPT-2602","PET-CT","Yesterday, 09:18 AM","In Review"],["RPT-2380","Histopathology","05 Dec 2026","Reviewed"]],
   notes:[["PET-CT under review; compare ejection fraction with previous study.","Dr. SYED MOHSIN ALI · Today"]]},
- {name:"Sara Malik",mr:"MR-10603",phone:"+966 5X XXX 7781",condition:"Palpitations — under investigation",history:"No previous MI / PCI / CABG / stent",htn:"No",dm:"No",meds:"None regular (synthetic)",allergies:"None known",lastEcg:"15 Dec 2026",lastPET-CT:"30 Nov 2026",
+ {name:"Sara Malik",mr:"MR-10603",phone:"+966 5X XXX 7781",condition:"Palpitations — under investigation",history:"No previous MI / PCI / CABG / stent",htn:"No",dm:"No",meds:"None regular (synthetic)",allergies:"None known",lastEcg:"15 Dec 2026",lastEcho:"30 Nov 2026",
   hist:[["RPT-2603","Tumor Markers","Yesterday","Needs Info"],["RPT-2451","Histopathology","15 Dec 2026","Reviewed"],["RPT-2319","PET-CT","30 Nov 2026","Reviewed"],["RPT-2204","Labs","02 Nov 2026","Reviewed"],["RPT-2598","Tumor Markers","27 Dec, 09:00 AM","Awaiting Review"]],
   notes:[["Tumor Markers pages 2-3 unclear; clearer copy requested from patient.","Dr. SYED MOHSIN ALI · Yesterday"]]},
- {name:"Usman Ali",mr:"MR-10629",phone:"+966 5X XXX 9034",condition:"Chest pain — identity verification pending",history:"Not confirmed (exception queue)",htn:"Not confirmed",dm:"Not confirmed",meds:"Not confirmed",allergies:"Not confirmed",lastEcg:"Not confirmed",lastPET-CT:"Not confirmed",
+ {name:"Usman Ali",mr:"MR-10629",phone:"+966 5X XXX 9034",condition:"Chest pain — identity verification pending",history:"Not confirmed (exception queue)",htn:"Not confirmed",dm:"Not confirmed",meds:"Not confirmed",allergies:"Not confirmed",lastEcg:"Not confirmed",lastEcho:"Not confirmed",
   hist:[],
   notes:[["No report attached yet — identity verification pending (demo). Held uploads are never auto-matched.","System · Yesterday"]]},
- {name:"Fatima Noor",mr:"MR-10712",phone:"+966 5X XXX 5519",condition:"Heart failure — stable (synthetic)",history:"CABG (2022, synthetic)",htn:"Yes",dm:"Yes — type 2",meds:"Bisoprolol, Furosemide (synthetic)",allergies:"Sulfa drugs (synthetic)",lastEcg:"18 Dec 2026",lastPET-CT:"18 Dec 2026",
+ {name:"Fatima Noor",mr:"MR-10712",phone:"+966 5X XXX 5519",condition:"Heart failure — stable (synthetic)",history:"CABG (2022, synthetic)",htn:"Yes",dm:"Yes — type 2",meds:"Bisoprolol, Furosemide (synthetic)",allergies:"Sulfa drugs (synthetic)",lastEcg:"18 Dec 2026",lastEcho:"18 Dec 2026",
   hist:[["RPT-2605","Labs","28 Dec, 3 PM","Reviewed"],["RPT-2490","PET-CT","18 Dec 2026","Reviewed"],["RPT-2402","Histopathology","01 Dec 2026","Reviewed"],["RPT-2599","Labs","27 Dec, 03:00 PM","In Review"]],
   notes:[["Labs reviewed; no change advised in demo note. Follow-up kept.","Dr. SYED MOHSIN ALI · 28 Dec 2026"]]},
- {name:"Hassan Tariq",mr:"MR-10720",phone:"+966 5X XXX 6642",condition:"Exertional breathlessness",history:"No previous MI / PCI / CABG / stent",htn:"Borderline",dm:"No",meds:"None regular (synthetic)",allergies:"None known",lastEcg:"02 Dec 2026",lastPET-CT:"02 Dec 2026",
+ {name:"Hassan Tariq",mr:"MR-10720",phone:"+966 5X XXX 6642",condition:"Exertional breathlessness",history:"No previous MI / PCI / CABG / stent",htn:"Borderline",dm:"No",meds:"None regular (synthetic)",allergies:"None known",lastEcg:"02 Dec 2026",lastEcho:"02 Dec 2026",
   hist:[["RPT-2606","Stress Test","28 Dec, 1 PM","Reviewed"],["RPT-2355","Histopathology","02 Dec 2026","Reviewed"]],
   notes:[["Stress test reviewed in demo; result explained at follow-up visit.","Dr. SYED MOHSIN ALI · 28 Dec 2026"]]},
- {name:"Maryam Aslam",mr:"MR-10745",phone:"+966 5X XXX 1188",condition:"Post-discharge follow-up (synthetic)",history:"MI managed medically (2025, synthetic)",htn:"Yes",dm:"No",meds:"Clopidogrel, Atorvastatin (synthetic)",allergies:"None known",lastEcg:"27 Dec 2026",lastPET-CT:"20 Dec 2026",
+ {name:"Maryam Aslam",mr:"MR-10745",phone:"+966 5X XXX 1188",condition:"Post-discharge follow-up (synthetic)",history:"MI managed medically (2025, synthetic)",htn:"Yes",dm:"No",meds:"Clopidogrel, Atorvastatin (synthetic)",allergies:"None known",lastEcg:"27 Dec 2026",lastEcho:"20 Dec 2026",
   hist:[["RPT-2607","Discharge Summary","27 Dec 2026","Reviewed"],["RPT-2440","Invasive Staging (TNM)","20 Dec 2026","Reviewed"]],
   notes:[["Discharge summary filed; medicines reconciled in demo record.","Dr. SYED MOHSIN ALI · 27 Dec 2026"]]},
- {name:"Bilal Hussain",mr:"MR-10761",phone:"+966 5X XXX 3307",condition:"New referral — chest discomfort",history:"No previous MI / PCI / CABG / stent",htn:"Yes — newly noted",dm:"No",meds:"None yet (synthetic)",allergies:"None known",lastEcg:"Today (uploaded)",lastPET-CT:"Not done yet",
+ {name:"Bilal Hussain",mr:"MR-10761",phone:"+966 5X XXX 3307",condition:"New referral — chest discomfort",history:"No previous MI / PCI / CABG / stent",htn:"Yes — newly noted",dm:"No",meds:"None yet (synthetic)",allergies:"None known",lastEcg:"Today (uploaded)",lastEcho:"Not done yet",
   hist:[["RPT-2608","Histopathology","Today, 08:57 AM","Awaiting Review"]],
   notes:[["First Histopathology received via WhatsApp; awaiting consultant review.","System · Today"]]}
 ];
